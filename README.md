@@ -1,4 +1,4 @@
-# JavaScript Expert
+# JS Expert Testing
 
 Exercises from the testing module of the JavaScript Expert course, covering mocks, stubs, spies, end-to-end tests with coverage and the start of a TDD project in plain Node.js.
 
@@ -22,8 +22,8 @@ Exercises from the testing module of the JavaScript Expert course, covering mock
 ### Installation
 Each lesson is a separate folder with its own `package.json` (lesson 01 has no dependencies).
 ```bash
-git clone git@github.com:IgrPhillipe/JavascriptExpert.git
-cd JavascriptExpert/JavascriptTesting
+git clone git@github.com:IgrPhillipe/js-expert-testing.git
+cd js-expert-testing/JavascriptTesting
 cd 02-stubs && npm install && cd ..   # repeat for 03, 04 and 05
 ```
 
